@@ -2,18 +2,18 @@
   <img src="data/icons/mavernix.svg" alt="Mavernix" width="160">
 </p>
 
-<h1 align="center">Mavernix</h1>
+<h1 align="center">Darwinism</h1>
 
 <p align="center">
-  <b>Turns your desktop more… lickable. now more polished and with added themes!</b><br>
+  <b>Turns your desktop into a fruitful workstation. now more polished and with added themes!</b><br>
   <a href="docs/building.md">Install</a> · <a href="docs/usage.md">Use</a> · <a href="docs/themes/README.md">Themes</a> · <a href="CONTRIBUTING.md">Contribute</a>
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/9JC4cWKzjT"><img src="https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white" alt="Join the Discord"></a>
+  <a href="https://discord.gg/9JC4cWKzjT"><img src="https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white" alt="Join the Mavernix Discord to chat with people who use Mavernix/Darwinism! "></a>
 </p>
 
-Mavernix is a Linux desktop with a menu bar up top, a dock down below, and windows that cast real shadows. Under the hood it's built on [Wayfire](https://github.com/WayfireWM/wayfire) and [Quickshell](https://quickshell.org).
+Darwinism is a Linux desktop with a menu bar up top, a dock down below, and windows that cast real shadows, inspired by MacOS. Under the hood it's built on [Wayfire](https://github.com/WayfireWM/wayfire) and [Quickshell](https://quickshell.org).
 
 On a fresh install it looks pretty plain, and that's on purpose. The fun starts if you've still got an old installer for a classic system somewhere. Hand it to the Theme Installer and it builds the whole look right on your machine:
 
@@ -22,24 +22,22 @@ On a fresh install it looks pretty plain, and that's on purpose. The fun starts 
 | macOS 10.14 Maojave | Mojave, light and dark | supported |
 | OS X 10.9.5 Mavericks | Sea Lion, light and dark | supported |
 | Mac OS X 10.3 Panther | | soon |
-| Mac OS 9 | | maybe.. |
+| Mac OS 9 | | soon |
 
-Mavernix doesn't ship any of Apple's files. Every look is built from your own copy of the installer.
+Darwinism doesn't ship any of Apple's files. Every look is built from your own copy of the installer.
 
 <p align="center">
   <img src="docs/images/sea-lion.jpg" alt="The Sea Lion look, dark on the left and light on the right">
 </p>
 
+
+
 ## Install
 
 This branch has a prebuilt binary in the releases section, it can be installed via pacman -U.
-Mavernix is built and tested on Arch Linux. It is in the AUR as [`mavernix`](https://aur.archlinux.org/packages/mavernix):
+Darwinism is built and tested on Arch Linux. It will be on the AUR soon.
 
-```sh
-yay -S mavernix
-```
-
-Then pick Mavernix on your login screen. Want to build it yourself? See [docs/building.md](docs/building.md).
+Once the installation is done, pick Darwinism on your login screen. Want to build it yourself? See [docs/building.md](docs/building.md).
 
 Just want to look around first? `dev/run-in-container` runs it in a Podman container, no install needed.
 
@@ -55,4 +53,4 @@ Bug reports, themes and docs fixes are all welcome, and you don't need to know a
 
 GPL-3.0-or-later, see [LICENSE](LICENSE). Two compositor plugins are based on Wayfire's and keep its MIT license too (`src/compositor/*/LICENSE-wayfire`).
 
-Mavernix is not affiliated with or endorsed by Apple Inc. Mac, macOS and OS X are trademarks of Apple Inc.
+Darwinism is not affiliated with or endorsed by Apple Inc. Mac, macOS and OS X are trademarks of Apple Inc.
